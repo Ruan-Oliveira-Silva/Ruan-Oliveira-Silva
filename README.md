@@ -7,7 +7,7 @@ Profissional em transição de carreira com **8 anos de experiência na área da
 - 🎓 Cursando **Análise e Desenvolvimento de Sistemas** (UniAnchieta) e **Engenharia de Software** (Anhanguera)
 - 💻 Foco atual em **Python**, desenvolvimento de **APIs REST**, automação e tratamento de dados
 - 🌱 Estudando boas práticas de arquitetura, testes e ecossistema backend
-- 📫 Como me encontrar: [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-LINK-AQUI)
+- 📫 Como me encontrar: [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oliveira-ruan/)
 
 ---
 
@@ -43,5 +43,4 @@ Profissional em transição de carreira com **8 anos de experiência na área da
 
 <p align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Ruan-Oliveira-Silva&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ruan-Oliveira-Silva&layout=compact&langs_count=6&theme=tokyonight"/>
-</p>
+  <img height="165em" src="
